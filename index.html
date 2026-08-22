@@ -1,0 +1,2119 @@
+
+<!DOCTYPE html>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+</style>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Prabha Chemicals Pvt Ltd | Cleaning Chemical Manufacturer</title>
+
+    <meta name="description"
+          content="Prabha Chemicals Pvt Ltd - Manufacturer of quality cleaning chemicals, liquid detergents, dishwash liquids, detergent cakes and dishwash bars.">
+
+    <style>
+
+        /* =====================================================
+           GLOBAL
+        ===================================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #172033;
+            background: #ffffff;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1250px;
+            margin: auto;
+        }
+
+
+        /* =====================================================
+           TOP BAR
+        ===================================================== */
+
+        .top-bar {
+            background: #063b78;
+            color: white;
+            padding: 9px 0;
+            font-size: 13px;
+        }
+
+        .top-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .top-left,
+        .top-right {
+            display: flex;
+            gap: 22px;
+        }
+
+        .top-bar span {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+        }
+
+
+        /* =====================================================
+           NAVIGATION
+        ===================================================== */
+
+        header {
+            background: white;
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            box-shadow: 0 3px 20px rgba(0,0,0,0.08);
+        }
+
+        .navbar {
+            min-height: 82px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .brand-icon {
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            background: linear-gradient(135deg,#0758a0,#16a8df);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .brand-text h1 {
+            color: #063b78;
+            font-size: 20px;
+            line-height: 1.1;
+        }
+
+        .brand-text span {
+            color: #ef2b2d;
+            font-size: 10px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+
+        .nav-links a {
+            color: #27384b;
+            font-size: 14px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #087bc1;
+        }
+
+        .nav-button {
+            background: #ef2b2d;
+            color: white !important;
+            padding: 12px 20px;
+            border-radius: 6px;
+        }
+
+
+        /* =====================================================
+           HERO
+        ===================================================== */
+
+        .hero {
+            min-height: 650px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    rgba(2,30,67,0.96) 0%,
+                    rgba(4,62,110,0.86) 45%,
+                    rgba(4,62,110,0.20) 100%
+                ),
+                url("products-banner.jpg");
+
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero-content {
+            width: 55%;
+            color: white;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-label {
+            display: inline-block;
+            color: #72d8ff;
+            font-size: 13px;
+            letter-spacing: 2px;
+            font-weight: bold;
+            margin-bottom: 18px;
+        }
+
+        .hero h2 {
+            font-size: 58px;
+            line-height: 1.08;
+            margin-bottom: 22px;
+        }
+
+        .hero h2 span {
+            color: #65d5ff;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #e2edf6;
+            max-width: 650px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            margin-top: 32px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 25px;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-primary {
+            background: #ef2b2d;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #cf1e20;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            border: 1px solid white;
+            color: white;
+        }
+
+        .btn-outline:hover {
+            background: white;
+            color: #063b78;
+        }
+
+
+        /* =====================================================
+           COMPANY HIGHLIGHTS
+        ===================================================== */
+
+        .highlights {
+            background: white;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+        }
+
+        .highlight-grid {
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+        }
+
+        .highlight {
+            text-align: center;
+            padding: 28px 15px;
+            border-right: 1px solid #e5e9ef;
+        }
+
+        .highlight:last-child {
+            border-right: none;
+        }
+
+        .highlight-icon {
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+
+        .highlight h3 {
+            color: #063b78;
+            font-size: 25px;
+        }
+
+        .highlight p {
+            color: #6d7988;
+            font-size: 13px;
+        }
+
+
+        /* =====================================================
+           SECTION
+        ===================================================== */
+
+        section {
+            padding: 90px 0;
+        }
+
+        .section-heading {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 50px;
+        }
+
+        .section-heading span {
+            color: #ef2b2d;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .section-heading h2 {
+            color: #063b78;
+            font-size: 40px;
+            line-height: 1.2;
+            margin: 12px 0;
+        }
+
+        .section-heading p {
+            color: #6b7785;
+        }
+
+
+        /* =====================================================
+           ABOUT
+        ===================================================== */
+
+        .about {
+            background: #f6f9fc;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 70px;
+            align-items: center;
+        }
+
+        .about-image {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 45px rgba(0,0,0,0.15);
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+        }
+
+        .about-content .label {
+            color: #ef2b2d;
+            font-weight: bold;
+            letter-spacing: 2px;
+            font-size: 13px;
+        }
+
+        .about-content h2 {
+            color: #063b78;
+            font-size: 40px;
+            line-height: 1.2;
+            margin: 15px 0 20px;
+        }
+
+        .about-content p {
+            color: #687586;
+            margin-bottom: 15px;
+        }
+
+        .check-list {
+            margin-top: 25px;
+        }
+
+        .check-list div {
+            margin: 12px 0;
+            font-weight: bold;
+            color: #27384b;
+        }
+
+        .check {
+            color: #ef2b2d;
+            margin-right: 8px;
+        }
+
+
+        /* =====================================================
+           PRODUCTS
+        ===================================================== */
+
+        .products {
+            background: white;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            gap: 22px;
+        }
+
+        .product-card {
+            border-radius: 15px;
+            overflow: hidden;
+            background: white;
+            border: 1px solid #e3e8ed;
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+        }
+
+        .product-image {
+            height: 230px;
+            background: #eef8fc;
+            overflow: hidden;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 22px;
+        }
+
+        .product-info h3 {
+            color: #063b78;
+            margin-bottom: 8px;
+            font-size: 19px;
+        }
+
+        .product-info p {
+            color: #6d7988;
+            font-size: 14px;
+        }
+
+        .product-tag {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 5px 10px;
+            border-radius: 20px;
+            background: #e9f7ff;
+            color: #087bc1;
+            font-size: 11px;
+            font-weight: bold;
+        }
+
+
+        /* =====================================================
+           PRODUCT SHOWCASE
+        ===================================================== */
+
+        .showcase {
+            background:
+                linear-gradient(
+                    110deg,
+                    #062d55,
+                    #087bc1
+                );
+            color: white;
+        }
+
+        .showcase-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 70px;
+        }
+
+        .showcase h2 {
+            font-size: 42px;
+            line-height: 1.2;
+            margin: 15px 0;
+        }
+
+        .showcase p {
+            color: #d5e7f4;
+        }
+
+        .showcase-image {
+            border-radius: 20px;
+            overflow: hidden;
+            background: white;
+            padding: 10px;
+        }
+
+        .showcase-image img {
+            width: 100%;
+            border-radius: 12px;
+        }
+
+
+        /* =====================================================
+           MANUFACTURING
+        ===================================================== */
+
+        .manufacturing {
+            background: #f5f9fc;
+        }
+
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            gap: 20px;
+        }
+
+        .process-card {
+            background: white;
+            padding: 30px 22px;
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid #e5e9ee;
+        }
+
+        .process-number {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            background: #063b78;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .process-card h3 {
+            color: #063b78;
+            margin-bottom: 10px;
+        }
+
+        .process-card p {
+            color: #718091;
+            font-size: 14px;
+        }
+
+
+        /* =====================================================
+           INDUSTRIES
+        ===================================================== */
+
+        .industry-grid {
+            display: grid;
+            grid-template-columns: repeat(6,1fr);
+            gap: 15px;
+        }
+
+        .industry {
+            text-align: center;
+            padding: 28px 12px;
+            border: 1px solid #e2e7eb;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .industry:hover {
+            background: #063b78;
+            color: white;
+            transform: translateY(-5px);
+        }
+
+        .industry-icon {
+            font-size: 34px;
+            margin-bottom: 10px;
+        }
+
+        .industry h3 {
+            font-size: 14px;
+        }
+
+
+        /* =====================================================
+           QUALITY
+        ===================================================== */
+
+        .quality {
+            background: #062d4f;
+            color: white;
+        }
+
+        .quality-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 70px;
+            align-items: center;
+        }
+
+        .quality .label {
+            color: #69d5ff;
+            letter-spacing: 2px;
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        .quality h2 {
+            font-size: 42px;
+            line-height: 1.2;
+            margin: 15px 0;
+        }
+
+        .quality p {
+            color: #c8dbe8;
+        }
+
+        .quality-list {
+            margin-top: 25px;
+        }
+
+        .quality-list div {
+            margin: 14px 0;
+            font-weight: bold;
+        }
+
+        .quality-check {
+            color: #65d5ff;
+            margin-right: 8px;
+        }
+
+        .quality-box {
+            background: rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.15);
+            border-radius: 15px;
+            padding: 35px;
+        }
+
+        .quality-box h3 {
+            color: #69d5ff;
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+
+        /* =====================================================
+           DEALER / DISTRIBUTOR CTA
+        ===================================================== */
+
+        .dealer {
+            background:
+                linear-gradient(
+                    110deg,
+                    #ef2b2d,
+                    #c81719
+                );
+            color: white;
+        }
+
+        .dealer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .dealer h2 {
+            font-size: 38px;
+        }
+
+        .dealer p {
+            margin-top: 8px;
+            color: #ffe3e3;
+        }
+
+        .white-button {
+            background: white;
+            color: #d71f21;
+        }
+
+
+        /* =====================================================
+           CONTACT
+        ===================================================== */
+
+        .contact {
+            background: #ffffff;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 60px;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 28px;
+        }
+
+        .contact-icon {
+            min-width: 50px;
+            height: 50px;
+            border-radius: 10px;
+            background: #eaf7fd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #087bc1;
+            font-size: 20px;
+        }
+
+        .contact-item h3 {
+            color: #063b78;
+            font-size: 17px;
+        }
+
+        .contact-item p {
+            color: #6d7988;
+            font-size: 14px;
+        }
+
+        form {
+            background: #f5f9fc;
+            padding: 35px;
+            border-radius: 15px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 14px;
+            margin-bottom: 15px;
+            border: 1px solid #dbe3e9;
+            border-radius: 6px;
+            outline: none;
+            font-family: inherit;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            border-color: #087bc1;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        button {
+            border: none;
+            cursor: pointer;
+        }
+
+
+        /* =====================================================
+           FOOTER
+        ===================================================== */
+
+        footer {
+            background: #041d32;
+            color: white;
+            padding-top: 60px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 40px;
+            padding-bottom: 50px;
+        }
+
+        footer h3 {
+            margin-bottom: 18px;
+        }
+
+        footer p,
+        footer a {
+            color: #aebdca;
+            font-size: 14px;
+        }
+
+        footer a {
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        footer a:hover {
+            color: #65d5ff;
+        }
+
+        .copyright {
+            text-align: center;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding: 20px;
+            color: #8da1b2;
+            font-size: 13px;
+        }
+
+
+        /* =====================================================
+           RESPONSIVE
+        ===================================================== */
+
+        @media(max-width:1000px) {
+
+            .nav-links {
+                gap: 15px;
+            }
+
+            .hero-content {
+                width: 70%;
+            }
+
+            .hero h2 {
+                font-size: 45px;
+            }
+
+            .product-grid {
+                grid-template-columns: repeat(2,1fr);
+            }
+
+            .process-grid {
+                grid-template-columns: repeat(2,1fr);
+            }
+
+            .industry-grid {
+                grid-template-columns: repeat(3,1fr);
+            }
+
+        }
+
+
+        @media(max-width:768px) {
+
+            .top-right {
+                display: none;
+            }
+
+            .nav-links,
+            .nav-button {
+                display: none;
+            }
+
+            .hero {
+                min-height: 580px;
+            }
+
+            .hero-content {
+                width: 100%;
+            }
+
+            .hero h2 {
+                font-size: 38px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .highlight-grid {
+                grid-template-columns: repeat(2,1fr);
+            }
+
+            .highlight {
+                border-right: none;
+            }
+
+            .about-grid,
+            .showcase-grid,
+            .quality-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .industry-grid {
+                grid-template-columns: repeat(2,1fr);
+            }
+
+            .dealer-content {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+        }
+
+
+        @media(max-width:500px) {
+
+            section {
+                padding: 60px 0;
+            }
+
+            .hero h2 {
+                font-size: 32px;
+            }
+
+            .highlight-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .process-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .industry-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section-heading h2,
+            .about-content h2,
+            .quality h2 {
+                font-size: 30px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     TOP BAR
+===================================================== -->
+
+<div class="top-bar">
+
+    <div class="container top-content">
+
+        <div class="top-left">
+
+            <span>📍 Salem-636308, Tamil Nadu, India</span>
+
+            <span>✉ prabhachemicals82@gmail.com</span>
+
+        </div>
+
+        <div class="top-right">
+
+            <span>☎ +91 90035 98962
+                     +91 96002 72562
+            </span>
+
+            <span>Mon - Sat: 9:00 AM - 6:00 PM</span>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+
+<header>
+
+    <div class="container navbar">
+
+        <a href="#home" class="brand">
+
+            <div class="brand-icon">
+            
+             <img
+                        src="C:\Users\nkavi\Downloads\ChatGPT Image Aug 21, 2026, 05_56_53 PM.png"
+                        alt="Matic Liquid Detergent">
+   
+            </div>
+
+            <div class="brand-text">
+
+                <h1>PRABHA CHEMICALS</h1>
+
+                <span>PRIVATE LIMITED</span>
+
+            </div>
+
+        </a>
+
+
+        <nav class="nav-links">
+
+            <a href="#home">Home</a>
+
+            <a href="#about">About Us</a>
+
+            <a href="#products">Products</a>
+
+            <a href="#manufacturing">Manufacturing</a>
+
+            <a href="#industries">Industries</a>
+
+            <a href="#quality">Quality</a>
+
+            <a href="#contact">Contact</a>
+
+            <a href="#contact" class="nav-button">
+                Get Quote
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="hero" id="home">
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <span class="hero-label">
+                MANUFACTURER • SUPPLIER • DISTRIBUTOR
+            </span>
+
+            <h2>
+                Quality Cleaning
+                <span>Chemical Products</span>
+                for Everyday Life
+            </h2>
+
+            <p>
+                Prabha Chemicals Pvt Ltd manufactures a wide range
+                of high-quality home-care and cleaning products,
+                delivering reliable solutions for homes,
+                businesses and institutional customers.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#products" class="btn btn-primary">
+                    View Our Products
+                </a>
+
+                <a href="#contact" class="btn btn-outline">
+                    Contact Us
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     HIGHLIGHTS
+===================================================== -->
+
+<div class="highlights">
+
+    <div class="container highlight-grid">
+
+        <div class="highlight">
+
+            <div class="highlight-icon">🏭</div>
+
+            <h3>Manufacturing</h3>
+
+            <p>Quality-focused production</p>
+
+        </div>
+
+
+        <div class="highlight">
+
+            <div class="highlight-icon">🧪</div>
+
+            <h3>Quality</h3>
+
+            <p>Consistent product standards</p>
+
+        </div>
+
+
+        <div class="highlight">
+
+            <div class="highlight-icon">🚚</div>
+
+            <h3>Distribution</h3>
+
+            <p>Reliable product supply</p>
+
+        </div>
+
+
+        <div class="highlight">
+
+            <div class="highlight-icon">🤝</div>
+
+            <h3>Partnership</h3>
+
+            <p>Dealer & distributor opportunities</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     ABOUT
+===================================================== -->
+
+<section class="about" id="about">
+
+    <div class="container about-grid">
+
+        <div class="about-image">
+
+            <img
+                src="C:\Users\nkavi\Downloads\Prabha_Chemicals_Product_Portfolio_Collage.png"
+                alt="Prabha Chemicals Products">
+
+        </div>
+
+
+        <div class="about-content">
+
+            <span class="label">
+                ABOUT PRABHA CHEMICALS pvt ltd
+            </span>
+
+            <h2>
+                Your Trusted Partner
+                in Cleaning Solutions
+            </h2>
+
+            <p>
+                Prabha Chemicals Pvt Ltd is engaged in the
+                manufacturing and supply of quality cleaning
+                and home-care chemical products.
+            </p>
+
+            <p>
+                Our product range is developed with a focus on
+                effective cleaning performance, attractive
+                packaging, reliable quality and customer value.
+            </p>
+
+            <p>
+                We serve retail customers, businesses, dealers,
+                distributors and institutional markets.
+            </p>
+
+
+            <div class="check-list">
+
+                <div>
+                    <span class="check">✓</span>
+                    Quality-focused manufacturing
+                </div>
+
+                <div>
+                    <span class="check">✓</span>
+                    Competitive pricing
+                </div>
+
+                <div>
+                    <span class="check">✓</span>
+                    Multiple product sizes
+                </div>
+
+                <div>
+                    <span class="check">✓</span>
+                    Dealer & distributor support
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     PRODUCTS
+===================================================== -->
+
+<section class="products" id="products">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span>OUR PRODUCT PORTFOLIO</span>
+
+            <h2>
+                Cleaning Products Manufactured by Us
+            </h2>
+
+            <p>
+                Our product portfolio is designed to deliver
+                powerful cleaning performance with convenient
+                packaging and practical usage.
+            </p>
+
+        </div>
+
+
+        <div class="product-grid">
+
+
+            <!-- PRODUCT 1 -->
+
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <img
+                        src="C:\Users\nkavi\Downloads\ChatGPT Image Aug 19, 2026, 04_27_08 PM.png"
+                        alt="Matic Liquid Detergent">
+
+                </div>
+
+                <div class="product-info">
+
+                    <h3>Matic Liquid Detergent</h3>
+
+                    <p>
+                        Liquid detergent designed for effective
+                        cleaning of clothes in Matic and liquid
+                        washing applications.
+                    </p>
+
+                    <span class="product-tag">
+                        • 500 ml • 1 L • 5 L
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 2 -->
+
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <img
+                        src="C:\Users\nkavi\Downloads\ChatGPT Image Aug 19, 2026, 04_27_22 PM.png"
+                        alt="Dishwash Liquid">
+
+                </div>
+
+                <div class="product-info">
+
+                    <h3>Dishwash Liquid</h3>
+
+                    <p>
+                        Effective dishwashing solution developed
+                        for removing grease and maintaining
+                        clean utensils.
+                    </p>
+
+                    <span class="product-tag">
+                        150 ml • 500 ml
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 3 -->
+
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <img
+                        src="C:\Users\nkavi\Downloads\ChatGPT Image Aug 21, 2026, 05_17_35 PM.png"
+                        alt="Detergent Cake">
+
+                </div>
+
+                <div class="product-info">
+
+                    <h3>Detergent Cake</h3>
+
+                    <p>
+                        Convenient detergent cake for everyday
+                        washing and cleaning applications.
+                    </p>
+
+                    <span class="product-tag">
+                        170 g • 250 g
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <img
+                        src="C:\Users\nkavi\Downloads\ChatGPT Image Aug 19, 2026, 04_26_07 PM.png"
+                        alt="Detergent Washing Powder">
+
+                </div>
+
+                <div class="product-info">
+
+                    <h3>Detergent Washing Powder</h3>
+
+                    <p>
+                        Convenient detergent cake for everyday
+                        washing and cleaning applications.
+                    </p>
+
+                    <span class="product-tag">
+                        500 g • 1 kg • 2 kg • 5 kg 
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PRODUCT 4 -->
+
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <img
+                        src="C:\Users\nkavi\Downloads\ChatGPT Image Aug 19, 2026, 04_26_53 PM.png"
+                        alt="Dishwash Bar">
+
+                </div>
+
+                <div class="product-info">
+
+                    <h3>Dishwash Bar</h3>
+
+                    <p>
+                        Dishwash bar formulated for effective
+                        cleaning of vessels and kitchen utensils.
+                    </p>
+
+                    <span class="product-tag">
+                        140 g
+                    </span>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     PRODUCT SHOWCASE
+===================================================== -->
+
+<section class="showcase">
+
+    <div class="container showcase-grid">
+
+        <div>
+
+            <span class="hero-label">
+                OUR PRODUCT RANGE
+            </span>
+
+            <h2>
+                Designed for
+                Powerful Cleaning
+            </h2>
+
+            <p>
+                From liquid detergents and dishwash liquids to
+                detergent cakes and dishwash bars, Prabha Chemicals
+                offers practical cleaning solutions for everyday
+                requirements.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#contact"
+                   class="btn btn-primary">
+                    Request Product Details
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="showcase-image">
+
+            <img
+                src="C:\Users\nkavi\Downloads\ChatGPT Image Aug 19, 2026, 04_38_06 PM.png"
+                alt="Prabha Chemicals Product Portfolio">
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     MANUFACTURING PROCESS
+===================================================== -->
+
+<section class="manufacturing" id="manufacturing">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span>OUR MANUFACTURING PROCESS</span>
+
+            <h2>
+                From Raw Materials to Finished Products
+            </h2>
+
+            <p>
+                Our manufacturing approach focuses on
+                consistency, efficiency and quality.
+            </p>
+
+        </div>
+
+
+        <div class="process-grid">
+
+
+            <div class="process-card">
+
+                <div class="process-number">
+                    01
+                </div>
+
+                <h3>
+                    Raw Material Selection
+                </h3>
+
+                <p>
+                    Selection and inspection of suitable
+                    raw materials for production.
+                </p>
+
+            </div>
+
+
+            <div class="process-card">
+
+                <div class="process-number">
+                    02
+                </div>
+
+                <h3>
+                    Formulation & Production
+                </h3>
+
+                <p>
+                    Controlled production and formulation
+                    processes for consistent output.
+                </p>
+
+            </div>
+
+
+            <div class="process-card">
+
+                <div class="process-number">
+                    03
+                </div>
+
+                <h3>
+                    Quality Checking
+                </h3>
+
+                <p>
+                    Product checks are carried out before
+                    final packaging and dispatch.
+                </p>
+
+            </div>
+
+
+            <div class="process-card">
+
+                <div class="process-number">
+                    04
+                </div>
+
+                <h3>
+                    Packaging & Distribution
+                </h3>
+
+                <p>
+                    Products are packed and prepared for
+                    supply to customers and partners.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     INDUSTRIES / MARKETS
+===================================================== -->
+
+<section id="industries">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span>MARKETS WE SERVE</span>
+
+            <h2>
+                Serving Different Customer Segments
+            </h2>
+
+        </div>
+
+
+        <div class="industry-grid">
+
+
+            <div class="industry">
+
+                <div class="industry-icon">
+                    🏠
+                </div>
+
+                <h3>
+                    Household
+                </h3>
+
+            </div>
+
+
+            <div class="industry">
+
+                <div class="industry-icon">
+                    🏪
+                </div>
+
+                <h3>
+                    Retail
+                </h3>
+
+            </div>
+
+
+            <div class="industry">
+
+                <div class="industry-icon">
+                    🏢
+                </div>
+
+                <h3>
+                    Commercial
+                </h3>
+
+            </div>
+
+
+            <div class="industry">
+
+                <div class="industry-icon">
+                    🏨
+                </div>
+
+                <h3>
+                    Hotels
+                </h3>
+
+            </div>
+
+
+            <div class="industry">
+
+                <div class="industry-icon">
+                    🧹
+                </div>
+
+                <h3>
+                    Cleaning Services
+                </h3>
+
+            </div>
+
+
+            <div class="industry">
+
+                <div class="industry-icon">
+                    🚚
+                </div>
+
+                <h3>
+                    Dealers
+                </h3>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     QUALITY
+===================================================== -->
+
+<section class="quality" id="quality">
+
+    <div class="container quality-grid">
+
+        <div>
+
+            <span class="label">
+                QUALITY & CUSTOMER COMMITMENT
+            </span>
+
+            <h2>
+                Quality Products.
+                Reliable Service.
+            </h2>
+
+            <p>
+                At Prabha Chemicals Pvt Ltd, we focus on
+                delivering dependable cleaning products while
+                building long-term relationships with customers,
+                dealers and distributors.
+
+                We introduce new products and improve existing ones to
+                meet customer requirements and market trends.
+            </p>
+
+
+            <div class="quality-list">
+
+                <div>
+                    <span class="quality-check">✓</span>
+                    Consistent product quality
+                </div>
+
+                <div>
+                    <span class="quality-check">✓</span>
+                    Effective cleaning performance
+                </div>
+
+                <div>
+                    <span class="quality-check">✓</span>
+                    Attractive and convenient packaging
+                </div>
+
+                <div>
+                    <span class="quality-check">✓</span>
+                    Reliable supply
+                </div>
+
+                <div>
+                    <span class="quality-check">✓</span>
+                    Dealer and distributor support
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="quality-box">
+
+            <h3>
+                Our Manufacturing Commitment
+            </h3>
+
+            <p>
+                We continuously work towards improving our
+                products, production processes and customer
+                service to provide better cleaning solutions
+                for the market.
+            </p>
+
+            <br>
+
+            <p>
+                Our objective is to establish Prabha Chemicals
+                as a trusted name in the cleaning and home-care
+                products segment.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     DEALER / DISTRIBUTOR
+===================================================== -->
+
+<section class="dealer">
+
+    <div class="container dealer-content">
+
+        <div>
+
+            <h2>
+                Become Our Dealer or Distributor
+            </h2>
+
+            <p>
+                Grow your business with Prabha Chemicals
+                products and our growing product portfolio.
+            </p>
+
+        </div>
+
+
+        <a href="#contact"
+           class="btn white-button">
+
+            Become a Partner
+
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     CONTACT
+===================================================== -->
+
+<section class="contact" id="contact">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span>CONTACT PRABHA CHEMICALS</span>
+
+            <h2>
+                Let's Build a Business Partnership
+            </h2>
+
+            <p>
+                Contact us for product enquiries, quotations,
+                dealer opportunities and distribution enquiries.
+            </p>
+
+        </div>
+
+
+        <div class="contact-grid">
+
+
+            <div>
+
+
+                <div class="contact-item">
+
+                    <div class="contact-icon">
+                        📍
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Company Location
+                        </h3>
+
+                        <p>
+                            6/70 A, V.R.Garden, Kadathur Agraharam, Chinna seeragapadi (po), Kadathur,</Salem-636308>, Tamil Nadu, India
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <div class="contact-icon">
+                        ☎
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Phone
+                        </h3>
+
+                        <p>
+                            +91 90035 98962
+                            +91 96002 72562
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <div class="contact-icon">
+                        ✉
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Email
+                        </h3>
+
+                        <p>
+                            prabhachemicals82@gmail.com
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <div class="contact-icon">
+                        🤝
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Business Enquiries
+                        </h3>
+
+                        <p>
+                            Dealer • Distributor • Wholesale
+                            • Product Enquiry
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <form>
+
+
+                <div class="form-row">
+
+                    <input
+                        type="text"
+                        placeholder="Your Name"
+                        required>
+
+                    <input
+                        type="email"
+                        placeholder="Email Address"
+                        required>
+
+                </div>
+
+
+                <input
+                    type="tel"
+                    placeholder="Phone Number">
+
+
+                <select>
+
+                    <option>
+                        Select Enquiry Type
+                    </option>
+
+                    <option>
+                        Product Enquiry
+                    </option>
+
+                    <option>
+                        Request for Quotation
+                    </option>
+
+                    <option>
+                        Dealer Enquiry
+                    </option>
+
+                    <option>
+                        Distributor Enquiry
+                    </option>
+
+                    <option>
+                        Wholesale Enquiry
+                    </option>
+
+                </select>
+
+
+                <textarea
+                    rows="6"
+                    placeholder="Enter your requirement">
+                </textarea>
+
+
+                <button
+                    type="submit"
+                    class="btn btn-primary">
+
+                    Send Enquiry
+
+                </button>
+
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+    <div class="container footer-grid">
+
+
+        <div>
+
+            <div class="brand">
+
+                <div class="brand-icon">
+                    ⚗
+                </div>
+
+                <div class="brand-text">
+
+                    <h1 style="color:white;">
+                        PRABHA CHEMICALS
+                    </h1>
+
+                    <span>
+                        PRIVATE LIMITED
+                    </span>
+
+                </div>
+
+            </div>
+
+            <p style="margin-top:20px;">
+
+                Manufacturer of cleaning and home-care
+                chemical products delivering quality,
+                value and reliable supply.
+
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3>
+                Company
+            </h3>
+
+            <a href="#about">
+                About Us
+            </a>
+
+            <a href="#manufacturing">
+                Manufacturing
+            </a>
+
+            <a href="#quality">
+                Quality
+            </a>
+
+            <a href="#contact">
+                Contact
+            </a>
+
+        </div>
+
+
+        <div>
+
+            <h3>
+                Products
+            </h3>
+
+            <a href="#products">
+                Matic Liquid Detergent
+            </a>
+
+             <a href="#products">
+                Detergent Washing Powder
+            </a>
+
+            <a href="#products">
+                Dishwash Liquid
+            </a>
+
+            <a href="#products">
+                Detergent Cake
+            </a>
+
+            <a href="#products">
+                Dishwash Bar
+            </a>
+
+        </div>
+
+
+        <div>
+
+            <h3>
+                Business
+            </h3>
+
+            <a href="#contact">
+                Dealer Enquiry
+            </a>
+
+            <a href="#contact">
+                Distributor Enquiry
+            </a>
+
+            <a href="#contact">
+                Wholesale
+            </a>
+
+            <a href="#contact">
+                Product Enquiry
+            </a>
+
+        </div>
+
+
+    </div>
+
+
+    <div class="copyright">
+
+        © 2001 Prabha Chemicals Pvt Ltd.
+        All Rights Reserved.
+
+    </div>
+
+</footer>
+
+
+</body>
+
+</html>
+```
